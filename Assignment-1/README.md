@@ -67,7 +67,11 @@ conferences.
 ## Evidence
 
 - NALI 2026 Event Poster
+- <img width="525" height="736" alt="photo_2026-12-26_02-47-15" src="https://github.com/user-attachments/assets/76a71f04-97e4-4a94-9086-6d82dbca45e5" />
+
 - Student as Manager Innovation Poster
+- <img width="1206" height="2023" alt="photo_2026-12-26_02-47-19" src="https://github.com/user-attachments/assets/f76fcc55-5490-4082-b7bd-52eb55da0971" />
+
 
 ## References
 
