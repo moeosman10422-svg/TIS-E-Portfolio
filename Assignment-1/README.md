@@ -73,6 +73,11 @@ conferences.
 - <img width="1206" height="2023" alt="photo_2026-12-26_02-47-19" src="https://github.com/user-attachments/assets/f76fcc55-5490-4082-b7bd-52eb55da0971" />
 
 
+### Final Group Video
+
+[Click here to watch our final group video on YouTube](https://youtu.be/DjM271c-T6g?si=Yh7Md2B6C9pacz-n)
+
+
 ## References
 
 - NALI 2026, Universiti Teknologi Malaysia:
