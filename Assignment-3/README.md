@@ -1,3 +1,4 @@
+[assignment 3 group 7_a4cf8a8e9e2d3059eb9655e47ae9b550.pdf](https://github.com/user-attachments/files/36849515/assignment.3.group.7_a4cf8a8e9e2d3059eb9655e47ae9b550.pdf)
 # Assignment 3 - Industrial Talk 3.0
 
 ## Event Information
@@ -117,8 +118,8 @@ For future industrial talks, I suggest including live IoT demonstrations and han
 <img width="919" height="1390" alt="photo_2026-12-26_03-31-50" src="https://github.com/user-attachments/assets/41110aef-53cc-454c-a1ed-9dcbb5763b7e" />
 
 ### Group Academic Report
+[assignment 3 group 7_a4cf8a8e9e2d3059eb9655e47ae9b550.pdf](https://github.com/user-attachments/files/36849519/assignment.3.group.7_a4cf8a8e9e2d3059eb9655e47ae9b550.pdf)
 
-[View Our Full Group Report (PDF)](./Group-Report.pdf)
 
 ## References
 
